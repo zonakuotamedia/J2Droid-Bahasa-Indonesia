@@ -44,7 +44,7 @@ jobs:
           apk=J2Droid-Bahasa-Indonesia/android-offline/converter/build/outputs/apk/debug/converter-debug.apk
           "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging "$apk" | tee /tmp/j2droid-badging.txt
           grep -q "versionName='0.4.0'" /tmp/j2droid-badging.txt
-          grep -q "application: label='J2Droid'" /tmp/j2droid-badging.txt
+          grep -q "application: label='Ghofardev'" /tmp/j2droid-badging.txt
           cp "$apk" J2Droid.apk
           ls -lh J2Droid.apk
       - name: Unggah artefak APK
